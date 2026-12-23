@@ -2,7 +2,7 @@ require 'active_record'
 
 # ActsAsCommentable
 module Juixe
-  module Acts #:nodoc:
+  module Acts
     module Commentable #:nodoc:
 
       def self.included(base)
